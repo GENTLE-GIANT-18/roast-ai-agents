@@ -1,0 +1,1 @@
+After 400 rubric reads and one perfectly tuned magic constant, my agent lost to an 868-byte spreadsheet.
